@@ -1,6 +1,6 @@
 # Applied NLP Mini Project - Option B (LLM Prompt Engineering)
 
-This project is a complete starter for your course requirement under **Option B: Apply LLMs**.
+This project is a complete starter for NLP course requirement under **Option B: Apply LLMs**.
 
 ## Problem
 We solve binary sentiment classification on a small subset of SST-2 (GLUE): classify each sentence as `positive` or `negative`.
