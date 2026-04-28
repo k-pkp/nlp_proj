@@ -119,23 +119,3 @@ To inspect the latest predictions:
 python -c "import pandas as pd; from glob import glob; latest = sorted(glob('results/predictions_*.csv'))[-1]; df = pd.read_csv(latest); print(df[['model','prompt','gold_label','predicted_label']].head())"
 ```
 
-## What To Include In Report
-
-Use `report/report_template.md` and fill:
-- Problem statement
-- Dataset and preprocessing
-- Prompt strategies and model setup
-- Results table and chart
-- Analysis of what worked, failed, and why
-
-For this project, the main story to report is:
-- Few-shot prompting performed best overall.
-- The base model was consistently stronger than the small model.
-- CoT no longer failed after the prompt was fixed, but it was not the best strategy.
-- Constraint-based output helped, but it was slightly less stable than few-shot.
-
-## Notes
-- Keep dataset small at first because local inference can still be slow on CPU.
-- If a response cannot be parsed to a valid label, it is marked `unknown` and excluded from metric computation.
-- The latest experiment in this workspace uses 200 SST-2 validation examples and stores the newest chart as `results/accuracy_plot_latest.png`.
- - The latest experiment in this workspace uses 200 SST-2 validation examples.
